@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Mi Tienda Online</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>🛍️ Bienvenido a Mi Tienda</h1>
+        <p>Elige tus productos favoritos y haz tu pedido en segundos</p>
+    </header>
+
+    <nav>
+        <ul class="menu">
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#carrito">Carrito</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- PRODUCTOS -->
+        <section id="productos">
+            <h2>✨ Productos Disponibles</h2>
+            <div class="grid">
+                <!-- Producto 1 -->
+                <div class="producto">
+                    <img src="img/lap.jpg" alt="Laptop Ultra 14">
+                    <h3>Laptop Ultra 14"</h3>
+                    <p>Ligera, rápida y elegante para oficina o estudios</p>
+                    <p><strong>S/. 4200.00</strong></p>
+                    <button onclick="agregarCarrito(1, 'Laptop Ultra 14', 4200)">Agregar al Carrito</button>
+                </div>
+                <!-- Producto 2 -->
+                <div class="producto">
+                    <img src="img/mouse.jpg" alt="Mouse Inalámbrico">
+                    <h3>Mouse Inalámbrico</h3>
+                    <p>Cómodo y portátil con batería recargable</p>
+                    <p><strong>S/. 120.00</strong></p>
+                    <button onclick="agregarCarrito(2, 'Mouse Inalámbrico', 120)">Agregar al Carrito</button>
+                </div>
+                <!-- Producto 3 -->
+                <div class="producto">
+                    <img src="img/teclado.jpg" alt="Teclado Mecánico RGB">
+                    <h3>Teclado Mecánico RGB</h3>
+                    <p>Ideal para gamers y programadores</p>
+                    <p><strong>S/. 350.00</strong></p>
+                    <button onclick="agregarCarrito(3, 'Teclado Mecánico RGB', 350)">Agregar al Carrito</button>
+                </div>
+                <!-- Producto 4 -->
+                <div class="producto">
+                    <img src="img/auriculares.jpg" alt="Auriculares Bluetooth">
+                    <h3>Auriculares Bluetooth</h3>
+                    <p>Sonido envolvente con cancelación de ruido</p>
+                    <p><strong>S/. 480.00</strong></p>
+                    <button onclick="agregarCarrito(4, 'Auriculares Bluetooth', 480)">Agregar al Carrito</button>
+                </div>
+                <!-- Producto 5 -->
+                <div class="producto">
+                    <img src="img/monitor.jpg" alt="Monitor 27 Full HD">
+                    <h3>Monitor 27" Full HD</h3>
+                    <p>Pantalla amplia y nítida para trabajo y entretenimiento</p>
+                    <p><strong>S/. 1100.00</strong></p>
+                    <button onclick="agregarCarrito(5, 'Monitor 27 Full HD', 1100)">Agregar al Carrito</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- CARRITO -->
+        <section id="carrito">
+            <h2>🛒 Carrito de Compras</h2>
+            <ul id="lista-carrito"></ul> <!-- 👈 ID lista-carrito -->
+            <p id="total"><strong>Total: S/. 0.00</strong></p>
+            <button id="hacer-pedido">Confirmar Pedido</button>
+        </section>
+
+    </main>
+
+    <!-- MODAL DE PAGO -->
+    <div id="modal-pago" class="modal">
+        <div class="modal-content">
+            <span class="cerrar" onclick="cerrarModal()">&times;</span>
+            <h3>Selecciona el método de pago</h3>
+            <div class="opciones-pago">
+                <button onclick="pagoEfectivo()">💵 Efectivo</button>
+                <button onclick="pagoYape()">📱 Yape/Plin</button>
+                <button onclick="pagoTarjeta()">💳 Tarjeta</button>
+            </div>
+            <div id="detalle-pago"></div>
+            <button id="confirmar-pago-btn" onclick="confirmarPagoModal()">Confirmar Pago</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 Mi Tienda Online - Desarrollado en Node.js + MySQL</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

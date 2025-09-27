@@ -1,0 +1,184 @@
+/* BODY Y HEADER */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f5f6fa;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(135deg, #0078d7, #00c6ff);
+  color: white;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+header h1 { margin: 0; font-size: 2.5rem; }
+header p { margin-top: 0.5rem; }
+
+/* MENÚ */
+nav ul.menu {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 0.5rem;
+  background: #0078d7;
+  margin: 0;
+}
+nav ul.menu li {
+  margin: 0 1rem;
+}
+nav ul.menu li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav ul.menu li a:hover {
+  text-decoration: underline;
+}
+
+/* MAIN SECTIONS */
+main { padding: 2rem; max-width: 1200px; margin: auto; }
+h2 { color: #0078d7; margin-bottom: 1rem; }
+
+/* GRID DE PRODUCTOS */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+/* TARJETA PRODUCTO */
+.producto {
+  background: linear-gradient(145deg, #ffffff, #f0f0f5);
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  padding: 1rem;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.producto:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+.producto img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 0.8rem;
+}
+.producto h3 {
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+  color: #333;
+}
+.producto p {
+  font-size: 0.95rem;
+  color: #555;
+  margin: 0.3rem 0;
+}
+.producto p strong {
+  color: #0078d7;
+  font-size: 1.1rem;
+}
+.producto button {
+  margin-top: 0.8rem;
+  background: #0078d7;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+.producto button:hover {
+  background: #005fa3;
+  transform: scale(1.05);
+}
+
+/* SECCIONES CARRITO Y PEDIDOS */
+section {
+  background: white;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+#carrito li, #pedidos li {
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+  background: #f9f9f9;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#carrito button, #pedidos button {
+  margin-left: 0.3rem;
+  padding: 0.3rem 0.6rem;
+  font-size: 0.9rem;
+}
+button:disabled { background: #ccc; cursor: not-allowed; }
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #f0f0f0;
+  font-size: 0.9rem;
+}
+
+/* MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+  justify-content: center; align-items: center;
+}
+.modal-content {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+  position: relative;
+}
+.modal-content .cerrar {
+  position: absolute;
+  top: 10px; right: 15px;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+.modal-content .opciones-pago button {
+  margin: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #0078d7;
+  color: white;
+  font-weight: bold;
+}
+.modal-content .opciones-pago button:hover {
+  background: #005fa3;
+}
+#confirmar-pago-btn {
+  display: none;
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+#confirmar-pago-btn:hover { background: #218838; }
